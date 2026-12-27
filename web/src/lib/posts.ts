@@ -101,10 +101,11 @@ const getAllItems = cache((baseDirectory: string): Post[] => {
       const fileName = path.basename(fullPath);
       const slug = fileName.replace(/\.md$/, '');
 
-      // Extract TOC
+      // Extract TOC (strip fenced code blocks so comments like `## ...` aren't treated as headings)
       const slugger = new GithubSlugger();
       const toc: TOCItem[] = [];
-      const headings = matterResult.content.match(/^#{2,3}\s+.+$/gm);
+      const contentWithoutCodeBlocks = matterResult.content.replace(/^(?:```|~~~)[\s\S]*?^(?:```|~~~)\s*$/gm, '');
+      const headings = contentWithoutCodeBlocks.match(/^#{2,3}\s+.+$/gm);
 
       if (headings) {
         headings.forEach((heading) => {

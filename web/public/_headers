@@ -20,12 +20,30 @@
 /img/*
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 
+/gear/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
 /favicon.png
   Cache-Control: public, max-age=604800
 
-# ── API / dynamic json – short cache ─────────────────────────────────────────
-/api/*
+/icon-*.png
+  Cache-Control: public, max-age=604800
+
+/apple-icon.png
+  Cache-Control: public, max-age=604800
+
+/manifest.json
+  Cache-Control: public, max-age=86400
+
+# ── API / dynamic json ───────────────────────────────────────────────────────
+/api/chat
   Cache-Control: no-store
+
+/api/*.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=600
+
+/api/*/*.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=600
 
 /portal-status.json
   Cache-Control: public, max-age=60, stale-while-revalidate=120

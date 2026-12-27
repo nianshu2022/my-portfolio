@@ -89,17 +89,18 @@ export default function RootLayout({
   return (
     <html lang="zh-CN" suppressHydrationWarning className="scroll-smooth" data-scroll-behavior="smooth">
       <head>
-        {/* Preconnect: image proxy & comments */}
-        <link rel="preconnect" href="https://wsrv.nl" />
+        {/* DNS prefetch only — avoid opening unused sockets on the homepage */}
         <link rel="dns-prefetch" href="https://wsrv.nl" />
-        <link rel="preconnect" href="https://giscus.app" />
+        <link rel="dns-prefetch" href="https://giscus.app" />
         <meta name="google-adsense-account" content="ca-pub-6153369929341681" />
         {/* P1: 防主题闪烁 - 在 JS 加载前同步设置 dark class，消除 FOUC */}
         <script dangerouslySetInnerHTML={{
           __html: `try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark')}}catch(e){}`
         }} />
         {isProduction ? (
-          <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6153369929341681" crossOrigin="anonymous"></script>
+          <script dangerouslySetInnerHTML={{
+            __html: `window.addEventListener('load',function(){var run=function(){var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6153369929341681';document.head.appendChild(s);};if('requestIdleCallback' in window){requestIdleCallback(run,{timeout:3000});}else{setTimeout(run,1500);}},{once:true});`
+          }} />
         ) : null}
       </head>
       <body

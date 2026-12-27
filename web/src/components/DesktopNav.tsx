@@ -18,7 +18,7 @@ export default function DesktopNav() {
 
   return (
     <nav className="hidden items-center gap-1 text-sm text-muted-foreground md:flex">
-      {navLinks.map(([label, href], index) => {
+      {navLinks.map(([label, href]) => {
         const isActive = pathname === href || pathname.startsWith(href + "/");
 
         return (

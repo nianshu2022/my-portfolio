@@ -6,7 +6,7 @@
     "scope": "/",
     "lang": "zh-CN",
     "display": "standalone",
-    "background_color": "#09090b",
+    "background_color": "#0d0d14",
     "theme_color": "#6366f1",
     "categories": ["personalization", "productivity", "education"],
     "icons": [

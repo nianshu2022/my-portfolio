@@ -42,7 +42,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   if (isAuthorized === null) {
     return (
       <div className="admin-workbench flex h-screen items-center justify-center">
-        <div className="admin-stamp">初始化内部档案台</div>
+        <div className="admin-stamp">初始化管理后台</div>
       </div>
     );
   }
@@ -56,7 +56,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     <div className="admin-workbench flex min-h-screen">
       <div className="fixed left-0 right-0 top-0 z-40 border-b border-foreground/35 bg-background/95 px-3 py-2 backdrop-blur md:hidden">
         <div className="flex items-center justify-between">
-          <Link href="/admin" className="font-black">内部档案台</Link>
+          <Link href="/admin" className="font-black">念舒后台</Link>
           <button onClick={handleLogout} className="font-mono text-xs text-muted-foreground">退出</button>
         </div>
         <nav className="mt-2 flex gap-2 overflow-x-auto pb-1">
@@ -85,8 +85,8 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                 <Database className="h-5 w-5" />
               </span>
               <div>
-                <h2 className="text-lg font-black leading-none text-foreground">内部档案台</h2>
-                <p className="mt-1 font-mono text-[10px] text-muted-foreground">ARCHIVE DESK</p>
+                <h2 className="text-lg font-black leading-none text-foreground">念舒后台</h2>
+                <p className="mt-1 font-mono text-[10px] text-muted-foreground">ADMIN PANEL</p>
               </div>
             </div>
             <div className="mt-4 grid grid-cols-[4rem_1fr] border border-border bg-card/70 font-mono text-xs">

@@ -58,7 +58,7 @@ export default function AboutPage() {
         <ScrollReveal className="min-w-0">
           <div className="relative overflow-hidden rounded-2xl" style={{ aspectRatio: "3/4", maxHeight: 480 }}>
             <Image
-              src="/img/graduation-profile-2024.jpg"
+              src="/img/graduation-profile-2024.webp"
               alt="念舒的个人照片"
               fill
               className="object-cover"

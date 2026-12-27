@@ -47,7 +47,7 @@ export default function AdminLoginPage() {
         <div className="hidden border-r border-foreground/45 p-8 md:block">
           <div className="admin-page-kicker">PRIVATE DESK</div>
           <h1 className="mt-8 max-w-sm text-[clamp(3.2rem,7vw,5.6rem)] font-black leading-none tracking-normal">
-            内部档案台
+            念舒后台
           </h1>
           <p className="mt-6 max-w-sm text-sm leading-7 text-muted-foreground">
             用来查看内容状态、读者留言、运行健康度和站点维护记录。这里不展示人设，只处理真实运行问题。

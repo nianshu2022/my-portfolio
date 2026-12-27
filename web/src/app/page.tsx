@@ -119,7 +119,7 @@ export default function Home() {
               <div className="avatar-ring" aria-hidden="true">
                 <div className="avatar-ring-inner">
                   <Image
-                    src="/img/avatar.png"
+                    src="/img/avatar-portrait.webp"
                     alt="念舒"
                     width={288}
                     height={288}
@@ -184,10 +184,11 @@ export default function Home() {
         <ScrollReveal>
           <div className="about-photo">
             <Image
-              src="/img/graduation-profile-2024.jpg"
+              src="/img/graduation-profile-2024.webp"
               alt="念舒的个人照片"
               width={600}
               height={800}
+              loading="lazy"
               className="h-full w-full object-cover"
               unoptimized
             />

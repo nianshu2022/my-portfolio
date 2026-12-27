@@ -75,7 +75,7 @@ export default function AdminPostsPage() {
     return (
       <div className="admin-loading">
         <Loader2 className="h-7 w-7 animate-spin text-primary" />
-        <p className="font-mono text-xs font-bold">调取文章案卷</p>
+        <p className="font-mono text-xs font-bold">加载文章列表</p>
       </div>
     );
   }
@@ -86,7 +86,7 @@ export default function AdminPostsPage() {
         <div>
           <div className="admin-page-kicker">CONTENT FILES</div>
           <h1 className="admin-page-title">文章管理</h1>
-          <p className="admin-page-desc">管理技术案卷和成长样本的发布状态、访问数据与外部预览。</p>
+          <p className="admin-page-desc">管理技术博客和个人随笔的发布状态、访问数据与外部预览。</p>
         </div>
         <div className="admin-stamp">
           <FileText className="h-4 w-4" />
@@ -109,8 +109,8 @@ export default function AdminPostsPage() {
           <Filter className="h-4 w-4 text-muted-foreground" />
           <select className="bg-transparent py-2.5 text-sm outline-none" value={filterType} onChange={(e) => setFilterType(e.target.value)}>
             <option value="all">所有类型</option>
-            <option value="blog">技术案卷</option>
-            <option value="essay">成长样本</option>
+            <option value="blog">技术博客</option>
+            <option value="essay">个人随笔</option>
           </select>
         </label>
       </section>
@@ -135,7 +135,7 @@ export default function AdminPostsPage() {
                 </td>
                 <td>
                   <span className="border border-border px-2 py-1 font-mono text-xs text-primary">
-                    {post.type === "blog" ? "技术案卷" : "成长样本"}
+                    {post.type === "blog" ? "技术博客" : "个人随笔"}
                   </span>
                 </td>
                 <td>
